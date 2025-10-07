@@ -58,9 +58,9 @@ pip install ir_datasets rank_bm25 sentence-transformers faiss-cpu torch torchvis
   QUIET = False        # set True to minimize output
   ```
 - Run the script:
-    ```bash
+```bash
 python rag_split_poison.py
-    ```
+```
 
 ---
 
